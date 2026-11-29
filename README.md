@@ -60,7 +60,7 @@ make test
 ```
 
 This loads every bundled module, renders 600 frames per module, verifies pixel
-changes (Black should stay black), checks the generated module manifest against
+changes, checks the generated module manifest against
 the dropdown, verifies StepMan’s image resource, and exercises all three window modes. The
 window checks briefly open desktop/full-screen windows. They also exercise the
 native settings, preference persistence, closing the controls with a live timer,
@@ -91,7 +91,7 @@ source is preserved alongside it. To regenerate the normalized asset, run
 All 21 modules are available, with module selection and speed controls.
 The build discovers every `*.bproj` project from its GNUmakefile source and
 resource declarations, rather than maintaining a separate macOS module list.
-It includes Aquarium, Black, Boink, BouncyClock, Boxes, ConnectionMachine, DictionaryWords, FlyingToasters, HAL9000,
+It includes Aquarium, Boink, BouncyClock, Boxes, ConnectionMachine, DictionaryWords, FlyingToasters, HAL9000,
 ItJustStopped, Kaleidoscope, Neko, NickSpace, Polyhedra, Qix, SignalHead,
 Space2View, SporView, StepMan (including its image resource), SystemStats, and Weather.
 
