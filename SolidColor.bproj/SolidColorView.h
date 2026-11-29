@@ -8,10 +8,6 @@
 #include <AppKit/AppKit.h>
 
 @interface SolidColorView : NSView
-{
-  NSView *inspectorView;
-  NSPopUpButton *darkPopUp, *lightPopUp;
-}
 @end
 
 #endif
